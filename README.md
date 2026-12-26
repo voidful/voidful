@@ -1,4 +1,4 @@
-# Eric Lam · 鍾浩霖
+# Eric Lam
 
 I’m a Ph.D. student at **National Taiwan University**, advised by Prof. Hung-yi Lee. I publish as **Ho-Lam Chung**. I study how models recognize and generate speech, especially when people switch languages mid-sentence.
 
@@ -46,8 +46,7 @@ Explore the [Barbet 1B language model](https://github.com/OpenFormosa/Barbet) an
 
 </details>
 
-<details>
-<summary>Daily arXiv word cloud and GitHub activity</summary>
+## Daily arXiv word cloud and GitHub activity
 
 I use [Phraseg](https://github.com/voidful/Phraseg) to extract phrases from recent arXiv cs.CL titles and abstracts. A daily [GitHub Action](https://github.com/voidful/voidful/actions/workflows/wordcloud.yml) updates this word cloud.
 
@@ -60,8 +59,6 @@ I use [Phraseg](https://github.com/voidful/Phraseg) to extract phrases from rece
   <img src="https://raw.githubusercontent.com/voidful/github-status/main/generated/status.gif" alt="GitHub activity" width="30%">
   <a href="https://ghfind.com/u/voidful?ref=badge"><img src="https://ghfind.com/api/card/voidful?theme=light" alt="GitHub Roast" width="30%"></a>
 </p>
-
-</details>
 
 I welcome research and open-source collaborations. [Email me](mailto:voidful@eric-lam.com) · [Support my work / 支持](https://voidful.bobaboba.me)
 
