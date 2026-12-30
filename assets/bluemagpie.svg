@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="106" viewBox="0 0 720 106" role="img" aria-labelledby="title desc">
+  <title id="title">Listen to BlueMagpie-TTS · 4 seconds</title>
+  <desc id="desc">Waveform of a Mandarin sentence with the English terms fine-tune and ASR highlighted. The link opens the original MP3.</desc>
+  <style>
+    .bg{fill:#f3f8ff;stroke:#cee1f7}.zh{stroke:#1260ae}.en{stroke:#ad3d10}
+    .word{fill:#a13b10}.play{fill:#1260ae}.time{fill:#334d68}.triangle{fill:white}
+    text{font:600 17px -apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;text-anchor:middle}
+    @media (max-width:500px){.word,.time{font-size:24px!important}}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#101e30;stroke:#293f57}.zh{stroke:#79c3ff}.en{stroke:#ffab74}
+      .word{fill:#ffb47e}.play{fill:#79c3ff}.time{fill:#cbdef1}.triangle{fill:#0b182a}
+    }
+  </style>
+  <rect class="bg" x=".5" y=".5" width="719" height="105" rx="14"/>
+  <circle class="play" cx="46" cy="53" r="24"/>
+  <path class="triangle" d="M40 42.5 Q40 41 41.5 42 L58 52 Q59.5 53 58 54 L41.5 64 Q40 65 40 63.5Z"/>
+  <g fill="none" stroke-width="2.9" stroke-linecap="round">
+    <path class="zh" d="M90 56.4v9.2M94 58.9v4.2M98 58.2v5.6M102 56.6v8.8M106 39.8v42.4M110 41.1v39.8M114 48.7v24.6M118 45.2v31.6M122 45.5v31M126 48.2v25.6M130 54v14M134 57.4v7.2M214 58.7v4.6M218 59.1v3.8M222 59.7v2.6M226 59.3v3.4M230 59.4v3.2M234 53.7v14.6M238 47.2v27.6M242 51.9v18.2M246 57.3v7.4M250 56.5v9M254 46.7v28.6M258 45.4v31.2M262 51v20M266 57v8M270 57.6v6.8M274 57v8M278 57.7v6.6M282 50.9v20.2M286 46.2v29.6M290 48.4v25.2M294 51v20M298 49.6v22.8M302 46.4v29.2M306 49.9v22.2M310 57v8M314 54.4v13.2M318 50.4v21.2M322 51.7v18.6M326 45.4v31.2M330 37v48M334 41.8v38.4M338 50v22M342 53v16M414 57.6v6.8M418 56.1v9.8M422 54.6v12.8M426 44.9v32.2M430 40.2v41.6M434 44.3v33.4M438 51.1v19.8M442 52.3v17.4M446 56v10M450 56v10M454 43.7v34.6M458 45.4v31.2M462 50.7v20.6M466 54.8v12.4M470 56.6v8.8M474 56.5v9M478 56.2v9.6M482 46.5v29M486 40.4v41.2M490 45v32M494 45.1v31.8M498 50.8v20.4M502 53.6v14.8M506 56.7v8.6M510 56.4v9.2M514 53.5v15M518 50.1v21.8M522 55.4v11.2M526 55v12M530 50.7v20.6M534 50.6v20.8M538 52v18M542 54.5v13M546 55.1v11.8M550 52.3v17.4M554 49.9v22.2M558 47v28M562 50.2v21.6M566 54.5v13M570 57.1v7.8M574 57v8M578 57.1v7.8M582 58.2v5.6M586 45.5v31M590 46.6v28.8M594 53.1v15.8M598 56.3v9.4M602 58.2v5.6M606 58.7v4.6M610 59.1v3.8M614 59.1v3.8M618 59.2v3.6M622 59.5v3M626 59.5v3M630 59.2v3.6"/>
+    <path class="en" d="M138 58v6M142 58.5v5M146 48.7v24.6M150 43.1v35.8M154 45v32M158 45.2v31.6M162 49.3v23.4M166 51.9v18.2M170 55.7v10.6M174 57.2v7.6M178 57.2v7.6M182 46.6v28.8M186 42.2v37.6M190 42.8v36.4M194 46.4v29.2M198 52.3v17.4M202 55.9v10.2M206 57.8v6.4M210 58.2v5.6M346 56.5v9M350 54v14M354 44.7v32.6M358 40.6v40.8M362 45.7v30.6M366 41v40M370 42.9v36.2M374 52.5v17M378 55.7v10.6M382 49v24M386 45.3v31.4M390 49.2v23.6M394 47.9v26.2M398 48v26M402 46.3v29.4M406 49.9v22.2M410 56.2v9.6"/>
+  </g>
+  <text class="word" x="172.3" y="25">fine-tune</text>
+  <text class="word" x="377.7" y="25">ASR</text>
+  <text class="time" x="671" y="59" style="font-size:18px">0:04</text>
+</svg>
