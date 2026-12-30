@@ -1,50 +1,27 @@
 # Eric Lam
 
-I’m a Ph.D. student at **National Taiwan University**, advised by Prof. Hung-yi Lee. I publish as **Ho-Lam Chung**. I study how models recognize and generate speech, especially when people switch languages mid-sentence.
+**I build speech models for the way people talk in Taiwan.** Sometimes that means switching into English twice in four seconds.
 
-I lead [OpenFormosa](https://openformosa.com/), where we build open models for Taiwan. I also develop apps like [BlackBear Dictation](https://github.com/OpenFormosa/blackbear-dictation), which runs our speech models offline on iPhone and Apple Watch.
+> 做完 **fine-tune**，我還跑了一輪 **ASR** 驗證確認字沒念錯。<br>
+> *After fine-tuning, I ran speech recognition to check the pronunciation.*
 
-[Website](https://eric-lam.com/) · [繁體中文](https://eric-lam.com/zh/) · [CV](https://eric-lam.com/cv.html) · [Google Scholar](https://scholar.google.com/citations?user=yhGRROAAAAAJ) · [Hugging Face](https://huggingface.co/voidful) · [App Store](https://apps.apple.com/us/developer/ho-lam-chung/id1896483913)
+[![Listen to BlueMagpie-TTS say the sentence above. Four-second MP3 with “fine-tune” and “ASR” highlighted in the waveform.](./assets/bluemagpie.svg)](https://openformosa.com/assets/audio/bluemagpie/zhhard_0476.mp3)
 
-## OpenFormosa
+[Listen to BlueMagpie-TTS describe its own test](https://openformosa.com/assets/audio/bluemagpie/zhhard_0476.mp3). [Breeze-ASR-25](https://openformosa.com/blog/2026/06/23/bluemagpie-tts/) got both English terms right. In [another clip](https://openformosa.com/assets/audio/bluemagpie/zhhard_0003.mp3), it heard `LLM` as `LOL and`.
 
-Try these open models with a local place name, a sentence in Taigi, or a handwritten form.
+**[Try BlueMagpie V2](https://tts.openformosa.com/)** · **[Transcribe with BlackBear](https://asr.openformosa.com/)**
 
-| Model | What to try | Links |
-| --- | --- | --- |
-| [BlackBear-ASR](https://github.com/OpenFormosa/blackbear-asr) | Transcribe Taiwanese Mandarin or turn spoken Taigi into Traditional Chinese subtitles. | [Demo](https://asr.openformosa.com/) · [Flash](https://github.com/OpenFormosa/blackbear-flash-asr) |
-| [BlueMagpie-TTS V2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | Read a mixed Mandarin–English sentence aloud, then adjust pronunciation, timing, and emphasis. | [Demo](https://tts.openformosa.com/) · [Weights](https://huggingface.co/OpenFormosa/BlueMagpie-TTS-v2) |
-| [SikaDeer-OCR](https://github.com/OpenFormosa/sikadeer-ocr) | Extract text from a form and check the characters where two recognizers disagree. | [Demo](https://ocr.openformosa.com/) · [Flash](https://github.com/OpenFormosa/sikadeer-flash-ocr) |
+I lead [OpenFormosa](https://openformosa.com/), where we build [open models](https://github.com/OpenFormosa) for Taiwanese Mandarin and Taigi. I’m a PhD student at **National Taiwan University**, advised by Prof. Hung-yi Lee.
 
-Explore the [Barbet 1B language model](https://github.com/OpenFormosa/Barbet) and [PangolinTokenizer](https://huggingface.co/OpenFormosa/PangolinTokenizer), or practice Taiwanese with [OpenTaigi](https://github.com/OpenFormosa/OpenTaigi).
+## Under the hood
 
-## Selected research
+- **[BlueMagpie-TTS](https://arxiv.org/html/2607.06054v1)** · We replaced VoxCPM2’s text frontend with [Barbet](https://github.com/OpenFormosa/Barbet). On 1,000 sentences, the recognizer transcribed our synthetic speech with a **4.81%** character error rate, down from **6.43%** for VoxCPM2 fine-tuned on the same voice. [ISCSLP 2026 Selected Outstanding Paper](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=7)
+- **[BlackBear Dictation](https://github.com/OpenFormosa/blackbear-dictation)** · I built an [offline app for iPhone and Apple Watch](https://apps.apple.com/us/app/id6844067924). On the watch, the [BlackBear Flash](https://github.com/OpenFormosa/blackbear-flash-asr) encoder runs on the Neural Engine, [640 ms of audio at a time](https://github.com/OpenFormosa/blackbear-dictation/blob/main/WATCH.md).
+- **[LLM-Codec](https://github.com/voidful/llm-codec)** · We trained an audio codec to preserve speech while making its tokens easier for a language model to predict. The extra prediction heads run only during training. [Findings of ACL 2026](https://aclanthology.org/2026.findings-acl.1308/)
 
-- **[BlueMagpie-TTS](https://arxiv.org/abs/2607.06054)** studies how text tokenization affects Taiwanese-accented speech synthesis. [ISCSLP 2026 Selected Outstanding Paper](https://iscslp.org/2026/program) · [Slides](https://eric-lam.com/iscslp/BlueMagpie-TTS_ISCSLP2026_slides.html)
-- **[LLM-Codec](https://aclanthology.org/2026.findings-acl.1308/)** trains an audio codec to produce tokens that language models can predict. Findings of ACL 2026 · [Code](https://github.com/voidful/llm-codec)
-- **[Listen, Think, Transcribe](https://arxiv.org/abs/2607.05051)** gives a speech recognizer more time to process difficult audio before it produces text. ISCSLP 2026 · [Slides](https://eric-lam.com/iscslp/LatentASR_ISCSLP2026_talk.html)
+I also build teaching tools. [Hung-Yi Lee Skill](https://github.com/voidful/hung-yi-lee-skill) draws on lecture transcripts and interviews with my advisor. [Slider](https://github.com/voidful/Slider) turns a paper into a talk you can control from your phone.
 
-[All papers and preprints](https://eric-lam.com/cv.html#cv-publications) · [Talks and service](https://eric-lam.com/cv.html#cv-activities)
-
-## Tools and apps
-
-- [Aixlarity](https://github.com/voidful/Aixlarity) gives coding agents separate workspaces so they can develop and review changes before you apply them.
-- [Slider](https://github.com/voidful/Slider) turns a paper into a talk with source references, speaker notes, and a phone remote.
-- [InkLayer](https://apps.apple.com/us/app/inklayer/id6824608659) puts handwriting, PDFs, and Markdown on one canvas. [SingSpark](https://apps.apple.com/us/app/singspark/id6767637172) gives live pitch feedback as you sing.
-- [CultureLog 台灣文化手帳](https://apps.apple.com/us/app/id6839101277) keeps a calendar of books, films, and exhibitions. [PopCube](https://apps.apple.com/us/app/popcube/id6838424091) turns scenes from Taiwan into 3D puzzles.
-
-[All apps by platform](https://eric-lam.com/#apps) · [Browse repositories](https://github.com/voidful?tab=repositories)
-
-<details>
-<summary>More open-source projects</summary>
-
-- **Speech and audio** · [Codec-SUPERB](https://github.com/voidful/Codec-SUPERB) · [FDSpeech](https://github.com/voidful/fd-speech) · [STITCH Agent](https://github.com/voidful/stitch-agent)
-- **Language models and agents** · [TextRL](https://github.com/voidful/TextRL) · [Awesome ChatGPT Dataset](https://github.com/voidful/awesome-chatgpt-dataset) · [Awesome Agent Dataset](https://github.com/voidful/awesome-agent-dataset) · [Taiwan Agent Bench](https://github.com/voidful/taiwan-agent-bench)
-- **Research** · [Hung-Yi Lee Skill](https://github.com/voidful/hung-yi-lee-skill) · [Academic Skills](https://github.com/voidful/academic-skills) · [Alchemist Playbook](https://github.com/voidful/AlchemistPlaybook) · [RefCheck](https://github.com/voidful/RefCheck) · [Daily Paper Scout](https://github.com/voidful/paper-daily)
-- **Taiwan data** · [TW Stock News](https://github.com/voidful/tw_news_stocker) · [Taiwan Stock Archive](https://github.com/voidful/tw_stocker) · [Institutional Stocker](https://github.com/voidful/tw-institutional-stocker) · [Taiwan Company Network](https://github.com/voidful/taiwan-company-network)
-- **Developer tools and local apps** · [GPU Info API](https://github.com/voidful/gpu-info-api) · [aidev](https://github.com/voidful/aidev) · [DevLEGO](https://github.com/voidful/DevLEGO) · [ShadowSpace](https://github.com/voidful/shadowspace) · [PhotoSpaceGuard](https://github.com/voidful/PhotoSpaceGuard)
-
-</details>
+[Website](https://eric-lam.com/) · [繁體中文](https://eric-lam.com/zh/) · [CV](https://eric-lam.com/cv.html) · [Google Scholar](https://scholar.google.com/citations?user=yhGRROAAAAAJ) · [Models](https://huggingface.co/OpenFormosa) · [Apps](https://eric-lam.com/#apps) · [Support / 支持](https://voidful.bobaboba.me)
 
 ## Daily arXiv word cloud and GitHub activity
 
@@ -60,6 +37,4 @@ I use [Phraseg](https://github.com/voidful/Phraseg) to extract phrases from rece
   <a href="https://ghfind.com/u/voidful?ref=badge"><img src="https://ghfind.com/api/card/voidful?theme=light" alt="GitHub Roast" width="30%"></a>
 </p>
 
-I welcome research and open-source collaborations. [Email me](mailto:voidful@eric-lam.com) · [Support my work / 支持](https://voidful.bobaboba.me)
-
-![Profile views](https://komarev.com/ghpvc/?username=voidful&color=grey)
+Know a phrase that trips up a speech model? [Send me the sentence](mailto:voidful@eric-lam.com) and how you’d say it.
